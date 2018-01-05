@@ -10,3 +10,11 @@ Displays a list of items to the Console output.
 
 # Todo
 - Custom background color for the label.
+
+# Example
+```c#
+ListOutputControl listOutputControl = new ListOutputControl();
+
+string[] colorNames = Enum.GetNames(typeof(ConsoleColor));
+listOutputControl.Write("Colors:", colorNames);
+```
