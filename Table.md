@@ -2,11 +2,13 @@
 - Displays tabular data on columns and rows.
 
 # Features
-- Optional table title.
+- Optional table title. - The title row can be displayed or not. If the title is null, the title row is hidden.
+- Title horizontal alignment. - The title text can be aligned to left, center or right, inside the title row.
 - Optional column headers.
 - Optional border.
-- Three types of borders out-of-the-box: plus-minus (+---+), single-line (┌───┐), double-line (╔═══╗)
-- Custom borders.
+- Custom border template. Three types of borders are provided out-of-the-box: plus-minus (+---+), single-line (┌───┐), double-line (╔═══╗)
+- Data cell horizontal alignment (at cell, row, column, table level)
+- Header cell horizontal alignment (at cell, column, table level)
 
 Obs: when content is aligned to center and there is an odd number of spaces, the content is aligned slightly to the left.
 
