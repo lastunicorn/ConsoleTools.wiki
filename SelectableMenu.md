@@ -1,7 +1,7 @@
-Description:
+# Description
 - A menu in which the user can navigate by using the up/down arrow keys.
 
-Features:
+# Features
 - Items display vertically - Display the menu items vertically in a list.
 - Up/Down navigation - Select a menu item using up/down keys.
 - Shortcut key selection - Select a menu item using a shortcut key.
@@ -12,5 +12,8 @@ Features:
 - Menu horizontal alignment - Align the menu in the console (Left, Center, Right).
 - Circular navigation - When reaching the top item go to the bottom item. When reaching the bottom item go to the top item.
 
-Todo:
+# Todo
 - Initially selected item - By setting the SelectedIndex or SelectedItem properties before displaying the menu.
+
+# Example
+Please see the demo project.
