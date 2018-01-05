@@ -1,0 +1,1 @@
+Contains static methods used for creating beeps of the specified notes.
