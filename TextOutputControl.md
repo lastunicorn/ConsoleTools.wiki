@@ -1,0 +1,12 @@
+Description:
+- Displays a value to the Console output.
+
+Features:
+- Custom label - The label displayed before the value.
+- Custom space amount between label and value.
+- Writes any type of values. The ToString method is called to convert the value to a text.
+- Custom color for the label.
+
+Todo:
+- Accept format-args values. (?) Do I need this?
+- Custom background color for the label.
