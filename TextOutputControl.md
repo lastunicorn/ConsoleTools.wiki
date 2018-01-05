@@ -14,6 +14,7 @@ Displays a value to the Console output.
 # Example
 ```c#
 TextOutputControl textOutputControl = new TextOutputControl();
+
 textOutputControl.Write("First Name:", "John");
 textOutputControl.Write("Last Name:", "Doe");
 textOutputControl.Write("Age:", "25");
