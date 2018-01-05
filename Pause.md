@@ -1,7 +1,22 @@
-Description:
+# Description
 - Displays a message to the Console and waits for the user to press any key.
 
-Features:
+# Features
 - Custom text message
 - Custom key that unlocks the pause. - Or any key if none is provided.
 - Can hide cursor while pausing.
+
+# Example
+```c#
+Pause.DisplayDefault();
+```
+or
+```c#
+Pause pause = new Pause
+{
+    Text = "Press P key to continue...",
+    HideCursor = true,
+    UnlockKey = ConsoleKey.P
+};
+pause.Display();
+```
