@@ -1,5 +1,5 @@
 # Description
-- Displays a list of items to the Console output.
+Displays a list of items to the Console output.
 
 # Features
 - Optional label - Displays a label at the top of the list.
