@@ -10,11 +10,3 @@ Displays a list of items to the Console output.
 
 # Todo
 - Custom background color for the label.
-
-# Example
-```
-TextOutputControl textOutputControl = new TextOutputControl();
-textOutputControl.Write("First Name:", "John");
-textOutputControl.Write("Last Name:", "Doe");
-textOutputControl.Write("Age:", "25");
-```
