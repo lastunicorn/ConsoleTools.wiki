@@ -2,11 +2,13 @@
 Displays a progress-like visual bar that moves continuously. It can be used for background jobs for which the remaining work cannot be predicted.
 
 # Features
-- Supports templates that control the aspect of the spinner (the displayed text for each frame).
-- Can change the interval time of the frames.
+- **Custom label** - Displays a custom text label in front (left) of the spinner.
+- **Optional label** - The label is optional. It can be hidden.
+- **Visual Template** - Supports templates that control the aspect of the spinner (the displayed text for each frame).
+- **Custom Speed** - Can change the time interval by which the frames are updated, speeding up or slowing down the animation.
 
-# Note:
-It does not support changing colors while spinning.
+# Note
+The Visual templates does not support changing colors for each frame.
 
 # Example
 ```c#
