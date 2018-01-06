@@ -11,7 +11,7 @@ It provides controls like:
   - [[Pause Control|Pause]] - Displays a pause text and waits for the user to press a key.
 - Progress
   - [[Progress Bar|ProgressBar]] - Displays a progress bar, to show the amount of finished work.
-  - [[Progress Spinner|ProgressSpinner]] - A "loading" control for the jobs when you cannot estimate the remaining work.
+  - [[Spinner|Spinner]] - A "loading" control for the jobs when you cannot estimate the remaining work.
 - Menus (Command Providers)
   - [[Selectable Menu|SelectableMenu]] - A menu where the user can navigate through the items with up/down keys
   - [[TextMenu|TextMenu]] - A menu where the user selects an item by typing its id.
