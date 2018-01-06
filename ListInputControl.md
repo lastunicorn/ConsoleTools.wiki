@@ -12,7 +12,7 @@ It stops when an empty string is encountered.
 - **Custom error message for type validation** - When the value cannot be converted into the required type, a custom error message is displayed to the user.
 
 
-# Todo
+# In the future
 - Custom validation mechanism.
 - Custom background color for the label.
 
@@ -21,3 +21,4 @@ It stops when an empty string is encountered.
 ListInputControl<string> beveragesInputControl = new ListInputControl<string>("What are your prefered beverages?");
 List<string> beverages = beveragesInputControl.Read();
 ```
+[[/images/list-input-control-example-result.png|ListInputControl Example Result]]
