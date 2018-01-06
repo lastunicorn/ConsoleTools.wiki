@@ -3,8 +3,8 @@ Reads a list of values from the Console input.
 It stops when an empty string is encountered.
 
 # Features
-- **Optional label** - Display an optional text label at the top of the list, before the user is allowed to write values.
-- **Custom color for the label** - The label can be written with different foreground color.
+- **Optional label** - Display an optional text label at the top of the list.
+- **Custom color for the label** - The label can be written with specified foreground color.
 - **Customizable bullet** - Provide a custom bullet text that is displayed in front of each item that the user is requested to write.
 - **Customizable space amount after the bullet** - Specify how many spaces to write between the bullet and the text that the user writes.
 - **Customizable items indentation** - Specify the amount of space left empty in front of the items.
