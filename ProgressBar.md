@@ -36,3 +36,6 @@ finishEvent.Wait();
 
 progressBar.Done();
 ```
+Result:
+
+[[/images/progress-bar-example-result.png|ProgressBar Example Result]]
