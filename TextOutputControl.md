@@ -19,3 +19,6 @@ textOutputControl.Write("First Name:", "John");
 textOutputControl.Write("Last Name:", "Doe");
 textOutputControl.Write("Age:", "25");
 ```
+Result:
+
+[[/images/text-output-control-example-result.png|TextOutputControl Example Result]]
