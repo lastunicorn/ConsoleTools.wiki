@@ -1,12 +1,16 @@
 # Description
-- Displays a progress bar and the associated value.
+Displays a progress bar and the associated underlying value.
 
 # Features
-- Custom Value positioning: left or right.
-- Custom unit of measurement.
-- Custom label text.
-- Custom value range.
-- Option available to allow values outside range.
+- **Custom label text** - A custom text can be provided to be displayed in front of the control.
+- **Optional label text** - The label text can be hidden.
+- **Custom value positioning** - Can specify to display the underlying value at the left or right of the progress bar.
+- **Custom unit of measurement** - A custom text can be provided to be displayed after the value.
+- **Custom value range** - The margin of the value range can be changed using the MinValue and MaxValue properties.
+- **Allow values outside range** - If the value to be displayed is outside the progress bar range, the closest margin is displayed instead.
+
+# In the future
+- **Optional value display** - Can decide if the underlying value should be displayed or not.
 
 # Example
 ```c#
