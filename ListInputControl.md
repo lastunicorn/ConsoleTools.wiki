@@ -21,6 +21,6 @@ It stops when an empty string is encountered.
 ListInputControl<string> beveragesInputControl = new ListInputControl<string>("What are your prefered beverages?");
 List<string> beverages = beveragesInputControl.Read();
 ```
-Result
+Result:
 
 [[/images/list-input-control-example-result.png|ListInputControl Example Result]]
