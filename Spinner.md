@@ -11,27 +11,35 @@ Displays a progress-like visual bar that moves continuously. It can be used for 
 The Visual templates provides, for each frame the text to be displayed. It does not provide any color.
 
 # Example
+## Static method (quick)
+```c#
+Spinner.Run(() =>
+{
+    // Do some work here.
+});
+```
+or
+```c#
+BubbleTemplate bubbleTemplate = new BubbleTemplate();
+
+Spinner.Run(bubbleTemplate, () =>
+{
+    // Do some work here.
+});
+```
+## Instance (more power)
 ```c#
 StickTemplate spinnerTemplate = new StickTemplate(),
 
-using (ProgressSpinner progressSpinner = new ProgressSpinner(spinnerTemplate))
+using (Spinner spinner = new Spinner(spinnerTemplate))
 {
-    progressSpinner.StepMiliseconds = SpinnerStepMilliseconds;
-    progressSpinner.Text = "Doing some work";
+    spinner.StepMiliseconds = SpinnerStepMilliseconds;
+    spinner.Text = "Doing some work";
 
-    progressSpinner.Start();
+    spinner.Start();
 
-    try
-    {
-        // Simulate work
-        Thread.Sleep(TimeSpan.FromSeconds(5));
-    }
-    finally
-    {
-        progressSpinner.Stop();
-        CustomConsole.WriteLineSuccess("[Done]");
-        CustomConsole.WriteLine();
-        CustomConsole.WriteLine();
-    }
+    // Do some work here.
+
+    spinner.Stop();
 }
 ```
