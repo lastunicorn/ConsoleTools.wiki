@@ -8,7 +8,7 @@ Displays a progress-like visual bar that moves continuously. It can be used for 
 - **Custom Speed** - Can change the time interval by which the frames are updated, speeding up or slowing down the animation.
 
 # Note
-The Visual templates does not support changing colors for each frame.
+The Visual templates provides, for each frame the text to be displayed. It does not provide any color.
 
 # Example
 ```c#
