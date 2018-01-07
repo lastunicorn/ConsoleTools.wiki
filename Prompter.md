@@ -1,20 +1,22 @@
 # Description
 - Displays a prompter and waits for the user to write a command.
-- Useful when writing a stateful cli application in which the user can write commands to the console.
+- Useful when writing a stateful CLI application in which the user can write commands to the console.
 
 # Features
-- Read a single command or run in a loop, to read commands until the Stop method is called.
-- Customizable prompter text.
-- Customizable prompter glyph.
-- Customizable amount of space before and after the prompter.
-- EnsureBeginOfLine - If the cursor is not at the begin of the line when the prompter must be displayed, the prompter is displayed on the next line.
+- **Read one command** - Read a single command, parses and returns it.
+- **Read infinite commands** - Reads commands in a loop until the Stop method is called.
+- **Customizable prompter text**
+- **Customizable prompter glyph**
+- **Customizable amount of space before and after the prompter**
+- **Display at the begin of line** - If the cursor is not at the begin of the line, the prompter is displayed on the next line.
 
 # Example
-Note: For a complete example please see the demo project.
+## Read until Stop()
+_**Note**: For a complete example please see the demo project._
 ```c#
-private static void StartDemo()
+private static void RunDemo()
 {
-    prompter = new CommandProviders.Prompter();
+    Prompter prompter = new Prompter();
     prompter.NewCommand += HandleNewCommand;
 
     prompter.Run();
@@ -24,40 +26,20 @@ private static void HandleNewCommand(object sender, NewCommandEventArgs e)
 {
     try
     {
-        IController controller = CreateController(e.Command);
-        controller.Execute(e.Command.Parameters);
+        CliCommand command = e.Command;
+        // Do something based on the command.
     }
     catch (Exception ex)
     {
         CustomConsole.WriteError(ex);
     }
-    finally
-    {
-        CustomConsole.WriteLine();
-    }
 }
-
-private static IController CreateController(CliCommand command)
+```
+## Read one
+```c#
+private static void RunDemo()
 {
-    switch (command.Name)
-    {
-        case "q":
-        case "quit":
-        case "exit":
-            return new ExitController(prompter);
-
-        case "help":
-            return new HelpController();
-
-        case "whale":
-        case "whales":
-            return new WhaleController();
-
-        case "prompter":
-            return new PrompterController(prompter);
-
-        default:
-            return new UnknownCommandController(command);
-    }
+    Prompter prompter = new Prompter();
+    CliCommand = command = prompter.RunOnce();
 }
 ```
