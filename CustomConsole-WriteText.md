@@ -5,6 +5,7 @@ A number of static methods that helps writing text to the console.
 - **Normal, Warning, Error and Emphasised text** - Specialized methods to write predefined types of text: Normal, Warning, Error and Emphasised.
 - **custom foreground and background colors** - Can specify a custom foreground and background colors.
 - **Write or WriteLine** - The methods come in pairs. One to just write the text and another one to write also the line terminator at the end.
+- **Horizontal Alignment** - The text can be aligned (left, center, right) relative to the ConsoleBuffer size.
 
 # Example
 ```c#
