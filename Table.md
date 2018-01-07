@@ -10,7 +10,7 @@
 - **Data cell horizontal alignment** - At cell, row, column, table level.
 - **Header cell horizontal alignment** - At cell, column, table level.
 
-**Obs**: when content is aligned to center and there is an odd number of spaces, the content is aligned slightly to the left.
+_**Obs**: when content is aligned to center and there is an odd number of spaces, the content is aligned slightly to the left._
 
 # Todo
 - Add data binding - Automatically generate columns and rows based on the property names.
