@@ -3,11 +3,11 @@ ConsoleTools is... well... a set of tools and "controls" for the .net Console.
 It provides controls like:
 - Data I/O
   - [[Table|Table]] - Displays tabular data.
-  - [[Input Value|TextInputControl]] - Reads a value from the user.
-  - [[Input List of Values|ListInputControl]] - Reads a list of values of the same type from the user.
-  - [[Output Value|TextOutputControl]] - Displays a value to the user.
-  - [[Output List of Values|ListOutputControl]] - Displays a list of values to the user.
-  - [[Yes/No Control|YesNoControl]] - Asks a question to the user and expects a yes/no answer.
+  - [[Input Value|TextInput Control]] - Reads a value from the user.
+  - [[Input List of Values|ListInput Control]] - Reads a list of values of the same type from the user.
+  - [[Output Value|TextOutput Control]] - Displays a value to the user.
+  - [[Output List of Values|ListOutput Control]] - Displays a list of values to the user.
+  - [[Yes/No Control|YesNoQuestion Control]] - Asks a question to the user and expects a yes/no answer.
   - [[Pause Control|Pause]] - Displays a pause text and waits for the user to press a key.
 - Progress
   - [[Progress Bar|ProgressBar]] - Displays a progress bar, to show the amount of finished work.
