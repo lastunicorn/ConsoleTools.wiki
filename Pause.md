@@ -7,10 +7,11 @@ Displays a message to the Console and waits for the user to press any key.
 - Can hide cursor while pausing.
 
 # Example
+## Static method (quick)
 ```c#
 Pause.DisplayDefault();
 ```
-or
+## Instance (more power)
 ```c#
 Pause pause = new Pause
 {
