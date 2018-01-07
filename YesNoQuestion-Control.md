@@ -10,8 +10,8 @@ The control displays a question and expects an answer of "yes" or "no".
 # Example
 This is a simple yes/no control with no default value.
 ```c#
-YesNoControl yesNoControl = new YesNoControl("Do you want to continue?");
-YesNoAnswer answer = yesNoControl.ReadAnswer();
+YesNoQuestion yesNoQuestion = new YesNoQuestion("Do you want to continue?");
+YesNoAnswer answer = yesNoQuestion.ReadAnswer();
 ```
 Result:
 
@@ -19,12 +19,12 @@ Result:
 
 This is a yes/no/cancel control with a default value of 'Yes'.
 ```c#
-YesNoControl yesNoControl = new YesNoControl("Do you want to continue?")
+YesNoQuestion yesNoQuestion = new YesNoQuestion("Do you want to continue?")
 {
     AcceptCancel = true,
     DefaultOption = YesNoAnswer.Yes
 };
-YesNoAnswer answer = yesNoControl.ReadAnswer();
+YesNoAnswer answer = yesNoQuestion.ReadAnswer();
 ```
 Result:
 
