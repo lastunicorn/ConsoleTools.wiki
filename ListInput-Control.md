@@ -4,7 +4,7 @@ It stops when an empty string is encountered.
 
 # Features
 - **Optional label** - Display an optional text label at the top of the list.
-- **Custom color for the label** - The label can be written with specified foreground color.
+- **Custom color for the label** - The label can be written with specified foreground and background colors.
 - **Customizable bullet** - Provide a custom bullet text that is displayed in front of each item that the user is requested to write.
 - **Customizable space amount after the bullet** - Specify how many spaces to write between the bullet and the text that the user writes.
 - **Customizable items indentation** - Specify the amount of space left empty in front of the items.
@@ -14,13 +14,12 @@ It stops when an empty string is encountered.
 
 # In the future
 - Custom validation mechanism.
-- Custom background color for the label.
 
 # Example
 ```c#
-ListInputControl<string> beveragesInputControl = new ListInputControl<string>("What are your prefered beverages?");
-List<string> beverages = beveragesInputControl.Read();
+ListInput<string> beveragesInput = new ListInput<string>("What are your prefered beverages?");
+List<string> beverages = beveragesInput.Read();
 ```
 Result:
 
-[[/images/list-input-control-example-result.png|ListInputControl Example Result]]
+[[/images/list-input-control-example-result.png|ListInput Example Result]]
