@@ -11,6 +11,10 @@ Displays a message to the Console and waits for the user to press any key.
 ```c#
 Pause.DisplayDefault();
 ```
+Result:
+
+[[/images/pause-control-quick-example-result.png|Pause Control Quick Example Result]]
+
 ## Instance (more power)
 ```c#
 Pause pause = new Pause
@@ -21,3 +25,6 @@ Pause pause = new Pause
 };
 pause.Display();
 ```
+Result:
+
+[[/images/pause-control-instance-example-result.png|Pause Control Instance Example Result]]
