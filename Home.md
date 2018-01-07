@@ -7,7 +7,7 @@ It provides controls like:
   - [[Input List of Values|ListInput Control]] - Reads a list of values of the same type from the user.
   - [[Output Value|TextOutput Control]] - Displays a value to the user.
   - [[Output List of Values|ListOutput Control]] - Displays a list of values to the user.
-  - [[Yes/No Control|YesNoQuestion Control]] - Asks a question to the user and expects a yes/no answer.
+  - [[Yes/No Question|YesNoQuestion Control]] - Asks a question to the user and expects a yes/no answer.
   - [[Pause Control|Pause]] - Displays a pause text and waits for the user to press a key.
 - Progress
   - [[Progress Bar|ProgressBar]] - Displays a progress bar, to show the amount of finished work.
