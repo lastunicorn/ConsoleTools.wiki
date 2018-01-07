@@ -10,7 +10,30 @@ Reads a value from the Console input.
 - **Custom label color** - Specify the foreground and background colors for the label.
 
 # Example
+## Static method (quick)
+```c#
+string firstName = TextInput<string>.QuickRead("First Name:");
+```
+Result:
+
+[[/images/text-input-control-quick-example-result.png|TextInput Control Quick Example Result]]
+
+## Instance (more power)
 ```c#
 TextInput<string> firstNameInput = new TextInput<string>("First Name:");
+firstNameInput.LabelForegroundColor = ConsoleColor.Cyan;
+
 string firstName = firstNameInput.Read();
+```
+Result:
+
+[[/images/text-input-control-instance-example-result.png|TextInput Control Instance Example Result]]
+
+## With default value
+```c#
+TextInput<int> numberInput = new TextInput<int>("Number:");
+numberInput.AcceptDefaultValue = true;
+numberInput.DefaultValue = 42;
+
+int number = numberInput.Read();
 ```
