@@ -28,8 +28,8 @@ Result:
 ```c#
 ListInput<string> beveragesInput = new ListInput<string>("What are your prefered beverages?");
 
-// beveragesInput.Bullet = "#";
-// beveragesInput.LabelForegroundColor = ConsoleColor.Cyan;
+beveragesInput.Bullet = "#";
+beveragesInput.LabelForegroundColor = ConsoleColor.Cyan;
 // etc...
 
 List<string> beverages = beveragesInput.Read();
