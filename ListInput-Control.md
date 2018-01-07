@@ -15,11 +15,25 @@ It stops when an empty string is encountered.
 # In the future
 - Custom validation mechanism.
 
-# Example
+# Examples
+## Static method (quick):
+```c#
+List<string> beverages = ListInput<string>.QuickRead("What are your prefered beverages?");
+```
+Result:
+
+[[/images/list-input-control-quick-example-result.png|ListInput Quick Example Result]]
+
+## Instance (more power):
 ```c#
 ListInput<string> beveragesInput = new ListInput<string>("What are your prefered beverages?");
+
+// beveragesInput.Bullet = "#";
+// beveragesInput.LabelForegroundColor = ConsoleColor.Cyan;
+// etc...
+
 List<string> beverages = beveragesInput.Read();
 ```
 Result:
 
-[[/images/list-input-control-example-result.png|ListInput Example Result]]
+[[/images/list-input-control-instance-example-result.png|ListInput Instance Example Result]]
