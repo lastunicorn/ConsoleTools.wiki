@@ -9,12 +9,25 @@ Displays a list of items to the Console output.
 - **Custom items indentation** - Specify the amount of space left empty in front of the items.
 
 # Example
+## Static method (quick)
 ```c#
-ListOutput listOutput = new ListOutput();
-
 string[] colorNames = Enum.GetNames(typeof(ConsoleColor));
-listOutput.Write("Colors:", colorNames);
+ListOutput.QuickWrite("Colors:", colors);
 ```
 Result:
 
-[[/images/list-output-control-example-result.png|ListOutput Example Result]]
+[[/images/list-output-control-quick-example-result.png|ListOutput Quick Example Result]]
+
+## Instance (more power)
+```c#
+ListOutput colorsOutput = new ListOutput();
+
+colorsOutput.Bullet = "#";
+colorsOutput.LabelForegroundColor = ConsoleColor.Cyan;
+// etc...
+
+colorsOutput.Write("Colors:", colors);
+```
+Result:
+
+[[/images/list-output-control-instance-example-result.png|ListOutput Instance Example Result]]
