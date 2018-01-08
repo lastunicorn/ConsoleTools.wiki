@@ -1,10 +1,17 @@
 ## What is it?
+
 ConsoleTools is a set of tools and "controls" for the .net Console that help reading and displaying data from/to the user.
 
-## Support
-For any question, problem or help needed please add an **Issue** on **GitHub**.
+
+## Bugs and feature requests
+
+For any bug or feature request please add a **[new issue](https://github.com/lastunicorn/ConsoleTools/issues/new).** on **GitHub**.
+
+Thank you :)
+
 
 ## Contents
+
 ConsoleTools contains the following controls:
 - Data I/O
   - [[Table|Table]] - Displays tabular data.
