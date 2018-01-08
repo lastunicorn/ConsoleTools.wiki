@@ -1,6 +1,11 @@
-ConsoleTools is... well... a set of tools and "controls" for the .net Console.
+## What is it?
+ConsoleTools is a set of tools and "controls" for the .net Console that help reading and displaying data from/to the user.
 
-It provides controls like:
+## Support
+For any question, problem or help needed please add an **Issue** on **GitHub**.
+
+## Contents
+ConsoleTools contains the following controls:
 - Data I/O
   - [[Table|Table]] - Displays tabular data.
   - [[Input Value|TextInput Control]] - Reads a value from the user.
@@ -19,4 +24,4 @@ It provides controls like:
 - Miscellaneous
   - [[Sound|Sound]] - A class that helps you make short sounds on specific frequencies.
   - [[Guardian|MachineLevelGuardian]] - A class that helps you prevent multiple instances of the same application.
-  - [[Console MVC Framework|Console MVC]] - A small framework that helps you structure the presentation level of a console application.
+- [[Console MVC Framework|Console MVC]] - A small framework that helps you structure the presentation level of a console application.
