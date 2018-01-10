@@ -15,10 +15,10 @@ For any bug or feature request please add a **[new issue](https://github.com/las
 ConsoleTools contains the following controls:
 - Data I/O
   - [[Table|Table]] - Displays tabular data.
-  - [[Input Value|TextInput Control]] - Reads a value from the user.
-  - [[Input List of Values|ListInput Control]] - Reads a list of values of the same type from the user.
-  - [[Output Value|TextOutput Control]] - Displays a value to the user.
-  - [[Output List of Values|ListOutput Control]] - Displays a list of values to the user.
+  - [[Read Value|TextInput Control]] - Reads a value from the user.
+  - [[Read List of Values|ListInput Control]] - Reads a list of values of the same type from the user.
+  - [[Write Value|TextOutput Control]] - Displays a value to the user.
+  - [[Write List of Values|ListOutput Control]] - Displays a list of values to the user.
   - [[Yes/No Question|YesNoQuestion Control]] - Asks a question to the user and expects a yes/no answer.
   - [[Pause Control|Pause]] - Displays a pause text and waits for the user to press a key.
 - Progress
