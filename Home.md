@@ -2,7 +2,7 @@
 
 ConsoleTools is a set of tools and "controls" for the .net Console that help reading and displaying data from/to the user.
 
-_**Note**: Until reaching the version 1.0.0 the controls are subject to change names, parameters or types and will not ensure backwards compatibility._
+_**Note**: Until reaching the version 1.0.0 the controls will NOT ensure backwards compatibility._
 
 
 ## Bugs and feature requests
