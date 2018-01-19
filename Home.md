@@ -13,11 +13,11 @@ For any bug or feature request please add a **[new issue](https://github.com/las
 ## Contents
 
 ConsoleTools contains the following controls:
-- Data I/O
+- Data read/write
   - [[Table|Table]] - Displays tabular data.
-  - [[Read Value|TextInput Control]] - Reads a value from the user.
+  - [[Read Value|ValueInput Control]] - Reads a value from the user.
   - [[Read List of Values|ListInput Control]] - Reads a list of values of the same type from the user.
-  - [[Write Value|TextOutput Control]] - Displays a value to the user.
+  - [[Write Value|ValueOutput Control]] - Displays a value to the user.
   - [[Write List of Values|ListOutput Control]] - Displays a list of values to the user.
   - [[Yes/No Question|YesNoQuestion Control]] - Asks a question to the user and expects a yes/no answer.
 - Progress
