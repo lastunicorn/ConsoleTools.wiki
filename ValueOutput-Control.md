@@ -10,7 +10,7 @@ Displays a value to the Console output.
 # Example
 ## Static method (quick)
 ```c#
-TextOutput.QuickWrite("Name:", "John Doe");
+ValueOutput.QuickWrite("Name:", "John Doe");
 ```
 Result:
 
@@ -18,13 +18,13 @@ Result:
 
 ## Instance (more power)
 ```c#
-TextOutput textOutput = new TextOutput();
+ValueOutput valueOutput = new ValueOutput();
 
-textOutput.LabelForegroundColor = ConsoleColor.DarkGreen;
+valueOutput.LabelForegroundColor = ConsoleColor.DarkGreen;
 
-textOutput.Write("First Name:", "John");
-textOutput.Write("Last Name:", "Doe");
-textOutput.Write("Age:", "25");
+valueOutput.Write("First Name:", "John");
+valueOutput.Write("Last Name:", "Doe");
+valueOutput.Write("Age:", "25");
 ```
 Result:
 
