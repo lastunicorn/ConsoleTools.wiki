@@ -31,4 +31,3 @@ ConsoleTools contains the following controls:
   - [[Pause Control|Pause]] - Displays a pause text and waits for the user to press a key.
   - [[Sound|Sound]] - A class that helps you make short sounds on specific frequencies.
   - [[Guardian|MachineLevelGuardian]] - A class that helps you prevent multiple instances of the same application.
-- [[Console MVC Framework|Console MVC]] - A small framework that helps you structure the presentation level of a console application.
