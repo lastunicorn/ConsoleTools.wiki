@@ -14,7 +14,7 @@ For any bug or feature request please add a **[new issue](https://github.com/las
 
 ConsoleTools contains the following controls:
 - Data read/write
-  - [[Table|Table]] - Displays tabular data.
+  - [[DataGrid|DataGrid]] - Displays tabular data.
   - [[Read Value|ValueInput Control]] - Reads a value from the user.
   - [[Read List of Values|ListInput Control]] - Reads a list of values of the same type from the user.
   - [[Write Value|ValueOutput Control]] - Displays a value to the user.
