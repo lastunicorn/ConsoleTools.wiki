@@ -29,9 +29,9 @@ dataGrid.AddRow("4,1", "4,2", "4,3", "4,4");
 dataGrid.DrawLinesBetweenRows = true;
 dataGrid.DisplayColumnHeaders = true;
 
-dataGrid.Border = TableBorder.DoubleLineBorder;
+dataGrid.Border = BorderTemplate.DoubleLineBorderTemplate;
 
-CustomConsole.WriteLine(dataGrid.ToString());
+dataGrid.Display();
 ```
 ```
 ╔══════════════════════════╗
