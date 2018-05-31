@@ -6,7 +6,10 @@
 - **Title horizontal alignment** - The title text can be aligned to left, center or right, inside the title row.
 - **Optional column headers**
 - **Optional border**
-- **Custom border template** - Three types of borders are provided out-of-the-box: plus-minus (+---+), single-line (┌───┐), double-line (╔═══╗)
+- **Custom border template** - Three types of borders are provided out-of-the-box:
+  - plus-minus (+---+)
+  - single-line (┌───┐)
+  - double-line (╔═══╗)
 - **Data cell horizontal alignment** - At cell, row, column, table level.
 - **Header cell horizontal alignment** - At cell, column, table level.
 - **Generate from DataTable or a List<T>** - Using reflection.
