@@ -17,10 +17,10 @@ _**Obs**: when content is aligned to center and there is an odd number of spaces
 ```c#
 DataGrid dataGrid = new DataGrid("Double-line Border");
 
-dataGrid.Columns.Add(new Column("One"));
-dataGrid.Columns.Add(new Column("Two"));
-dataGrid.Columns.Add(new Column("Three"));
-dataGrid.Columns.Add(new Column("Four"));
+dataGrid.Columns.Add("One");
+dataGrid.Columns.Add("Two");
+dataGrid.Columns.Add("Three");
+dataGrid.Columns.Add("Four");
 
 dataGrid.AddRow("1,1", "1,2", "1,3", "1,4");
 dataGrid.AddRow("2,1", "2,2", "2,3", "2,4");
