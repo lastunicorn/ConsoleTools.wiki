@@ -9,6 +9,7 @@
 - **Custom border template** - Three types of borders are provided out-of-the-box: plus-minus (+---+), single-line (┌───┐), double-line (╔═══╗)
 - **Data cell horizontal alignment** - At cell, row, column, table level.
 - **Header cell horizontal alignment** - At cell, column, table level.
+- **Generate from DataTable or a List<T>** - Using reflection.
 
 _**Obs**: when content is aligned to center and there is an odd number of spaces, the content is aligned slightly to the left._
 
