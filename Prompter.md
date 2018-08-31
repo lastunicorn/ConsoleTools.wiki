@@ -38,6 +38,7 @@ private static void HandleNewCommand(object sender, NewCommandEventArgs e)
 private static void RunDemo()
 {
     Prompter prompter = new Prompter();
-    CliCommand = command = prompter.RunOnce();
+    prompter.DisplayOnce();
+    CliCommand command = prompter.LastCommand;
 }
 ```
