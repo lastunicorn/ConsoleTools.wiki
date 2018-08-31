@@ -1,7 +1,47 @@
 # Description
 Displays a list of items and asks the user to select one by typing its id.
-When a item is selected, if it has an associated command, it is executed.
-Alternatively, if there is no Command associated with the item, the selected item can be retrieved and some decisions can be taken based on it.
+When an item is selected, if it has an associated command, it is executed.
 
 # Example
-Please see the demo application.
+_Please see also the demo application._
+```c#
+private void DisplayMenu()
+{
+    TextMenu textMenu = new TextMenu
+    {
+        Title = new TextBlock
+        {
+            Text = "Demo Application",
+            ForegroundColor = ConsoleColor.Cyan,
+            MarginBottom = 1
+        },
+        MarginTop = 1,
+        MarginBottom = 1,
+        EraseAfterClose = true,
+    };
+
+    textMenu.MenuItems.AddRange(new List<TextMenuItem>
+    {
+        new TextMenuItem
+        {
+            Id = "1",
+            Text = "New Game",
+            Command = new NewGameCommand()
+        },
+        new TextMenuItem
+        {
+            Id = "2",
+            Text = "Save Game",
+            Command = new SaveGameCommand()
+        },
+        new TextMenuItem
+        {
+            Id = "3",
+            Text = "Load Game",
+            Command = new LoadGameCommand()
+        }
+    });
+
+    textMenu.Display();
+}
+```
