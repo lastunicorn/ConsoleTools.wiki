@@ -2,7 +2,7 @@
 A menu in which the user can navigate by using the up/down arrow keys.
 
 # Features
-- **Vertical list display** - Display the menu items vertically in a list.
+- **Vertical list** - Display the menu items vertically in a list.
 - **Up/Down key navigation** - Select a menu item using up/down keys.
 - **Shortcut key selection** - Select a menu item using a shortcut key.
 - **Items horizontal alignment** - Horizontally align the menu items inside the menu (Left, Center, Right).
