@@ -2,7 +2,12 @@
 Displays a list of items and asks the user to select one by typing its id.
 When an item is selected, if it has an associated command, it is executed.
 
-**Note**: To repeatedly display the TextMenu see the [[ControlRepeater|ControlRepeater]] control.
+# Features
+- **Id selection** - Select a menu item by typing its id.
+- **Enable/Disable menu items** - The disabled items are displayed with another color and cannot be selected.
+- **Show/Hide menu items** - The hidden items are not displayed at all.
+- **Commands** - Can attach Commands to menu items that will be executed when the menu item is selected.
+- **IRepeatableSupport** - This control offers support to be used by the [[ControlRepeater|ControlRepeater]].
 
 # Example
 _Please see also the demo application._
