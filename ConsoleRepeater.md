@@ -25,4 +25,7 @@ ControlRepeater menuRepeater = new ControlRepeater
 };
 
 menuRepeater.Display();
+
+// Later...
+menuRepeater.RequestClose();
 ```
