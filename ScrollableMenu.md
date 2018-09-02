@@ -42,7 +42,8 @@ private void DisplayMenu()
         {
             Text = "Load Game",
             Command = new LoadGameCommand()
-        }
+        },
+        ...
     });
 
     scrollableMenu.Display();
