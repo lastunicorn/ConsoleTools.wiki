@@ -20,7 +20,7 @@ private void DisplayMenu()
         EraseAfterClose = true,
     };
 
-    textMenu.MenuItems.AddRange(new List<TextMenuItem>
+    textMenu.AddItems(new List<TextMenuItem>
     {
         new TextMenuItem
         {
