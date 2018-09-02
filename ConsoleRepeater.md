@@ -1,5 +1,5 @@
 # Description
-Displays a control repeatedly until the it is explicitly stopped.
+Displays a control repeatedly until it is explicitly stopped.
 
 # Features
 - **It is a Control, too** - The ControlRepeater is itself a Control and it has the same base behavior as any other control.
