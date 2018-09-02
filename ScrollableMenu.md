@@ -48,3 +48,6 @@ private void DisplayMenu()
     scrollableMenu.Display();
 }
 ```
+Result:
+
+[[/images/scrollable-menu-example-result.png|ScrollableMenu Example Result]]
