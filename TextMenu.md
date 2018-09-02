@@ -2,6 +2,8 @@
 Displays a list of items and asks the user to select one by typing its id.
 When an item is selected, if it has an associated command, it is executed.
 
+**Note**: To repeatedly display the TextMenu see the [[ControlRepeater|ControlRepeater]] control.
+
 # Example
 _Please see also the demo application._
 ```c#
