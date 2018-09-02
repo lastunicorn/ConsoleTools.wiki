@@ -10,6 +10,7 @@ A menu in which the user can navigate by using the up/down arrow keys.
 - **Menu horizontal alignment** - Align the menu in the console's buffer (Left, Center, Right).
 - **Items horizontal alignment** - Horizontally align the menu items inside the menu (Left, Center, Right).
 - **Circular navigation** - When reaching the top item go to the bottom item. When reaching the bottom item go to the top item.
+- **IRepeatableSupport** - This control offers support to be used by the [[ControlRepeater|ControlRepeater]].
 
 # In the future
 - **Initially selected item** - By setting the SelectedIndex or SelectedItem properties before displaying the menu.
