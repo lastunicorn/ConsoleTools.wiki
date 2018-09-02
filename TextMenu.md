@@ -40,8 +40,13 @@ private void DisplayMenu()
             Text = "Load Game",
             Command = new LoadGameCommand()
         }
-    });
+    },
+    ...
+);
 
     textMenu.Display();
 }
 ```
+Result:
+
+[[/images/text-menu-example-result.png|TextMenu Example Result]]
