@@ -12,7 +12,7 @@ A menu in which the user can navigate by using the up/down arrow keys.
 - **Circular navigation** - When reaching the top item go to the bottom item. When reaching the bottom item go to the top item.
 
 # In the future
-- Initially selected item - By setting the SelectedIndex or SelectedItem properties before displaying the menu.
+- **Initially selected item** - By setting the SelectedIndex or SelectedItem properties before displaying the menu.
 
 # Example
 _Please see the demo project._
