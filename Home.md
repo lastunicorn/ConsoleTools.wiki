@@ -29,5 +29,6 @@ ConsoleTools contains the following controls:
   - [[Prompter|Prompter]] - Displays a prompter and waits for the user to type a command.
 - Miscellaneous
   - [[Pause Control|Pause]] - Displays a pause text and waits for the user to press a key.
+  - [[ControlRepeater|ControlRepeater]] - Repeatedly display a specific control it is closed.
   - [[Sound|Sound]] - A class that helps you make short sounds on specific frequencies.
   - [[Guardian|MachineLevelGuardian]] - A class that helps you prevent multiple instances of the same application.
