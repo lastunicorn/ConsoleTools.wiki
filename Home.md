@@ -24,7 +24,7 @@ ConsoleTools contains the following controls:
   - [[Progress Bar|ProgressBar]] - Displays a progress bar, to show the amount of finished work.
   - [[Spinner|Spinner]] - A "loading" control for the jobs when you cannot estimate the remaining work.
 - Menus (Command Providers)
-  - [[Scrollable Menu|ScrollableMenu]] - A menu where the user can navigate through the items with up/down keys
+  - [[Scroll Menu|ScrollMenu]] - A menu where the user can navigate through the items with up/down keys
   - [[TextMenu|TextMenu]] - A menu where the user selects an item by typing its id.
   - [[Prompter|Prompter]] - Displays a prompter and waits for the user to type a command.
 - Miscellaneous
