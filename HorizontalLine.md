@@ -14,13 +14,20 @@ Displays a horizontal line created by repeating a single character until the end
 ```c#
 HorizontalLine.QuickDisplay();
 ```
+Result:
+
+[[/images/horizontal-line-quick-example-result.png|HorizontalLine Quick Example Result]]
 
 ## Instance (more power)
 ```c#
 HorizontalLine horizontalLine = new HorizontalLine
 {
-	ForegroundColor = ConsoleColor.Magenta,
-	Margin = "0 1",
+    Character = '*',
+    ForegroundColor = ConsoleColor.Magenta,
+    Margin = "0 1",
 };
 horizontalLine.Display();
 ```
+Result:
+
+[[/images/horizontal-line-instance-example-result.png|HorizontalLine Instance Example Result]]
