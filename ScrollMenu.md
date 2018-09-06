@@ -20,14 +20,14 @@ _Please see the demo project._
 ```c#
 private void DisplayMenu()
 {
-    ScrollableMenu scrollableMenu = new ScrollableMenu
+    ScrollMenu scrollMenu = new ScrollMenu
     {
         MarginTop = 1,
         MarginBottom = 1,
         EraseAfterClose = true
     };
 
-    scrollableMenu.AddItems(new IMenuItem[]
+    scrollMenu.AddItems(new IMenuItem[]
     {
         new LabelMenuItem
         {
@@ -47,9 +47,9 @@ private void DisplayMenu()
         ...
     });
 
-    scrollableMenu.Display();
+    scrollMenu.Display();
 }
 ```
 Result:
 
-[[/images/scrollable-menu-example-result.png|ScrollableMenu Example Result]]
+[[/images/scrollable-menu-example-result.png|ScrollMenu Example Result]]

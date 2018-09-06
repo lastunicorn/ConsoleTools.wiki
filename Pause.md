@@ -10,7 +10,7 @@ Displays a message to the Console and waits for the user to press any key.
 # Example
 ## Static method (quick)
 ```c#
-Pause.QuickPause();
+Pause.QuickDisplay();
 ```
 Result:
 
