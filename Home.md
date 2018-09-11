@@ -37,3 +37,6 @@ ConsoleTools contains the following controls:
 ## Inheritance diagram
 
 [[/images/controls-diagram.png|Controls Diagram]]
+
+- _**Firefox:** Right-click on diagram -> View Image_
+- _**Chrome:** Right-click in diagram -> Open image in new tab_
