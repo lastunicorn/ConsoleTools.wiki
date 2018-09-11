@@ -32,3 +32,8 @@ ConsoleTools contains the following controls:
   - [[ControlRepeater|ControlRepeater]] - Repeatedly display a specific control it is closed.
   - [[Sound|Sound]] - A class that helps you make short sounds on specific frequencies.
   - [[Guardian|MachineLevelGuardian]] - A class that helps you prevent multiple instances of the same application.
+
+
+## Inheritance diagram
+
+[[/images/controls-diagram.png|Controls Diagram]]
