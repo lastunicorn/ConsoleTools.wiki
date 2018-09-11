@@ -12,7 +12,7 @@ Reads a value from the Console input.
 # Example
 ## Static method (quick)
 ```c#
-string firstName = TextInput<string>.QuickRead("First Name:");
+string firstName = ValueView<string>.QuickRead("First Name:");
 ```
 Result:
 
@@ -20,7 +20,7 @@ Result:
 
 ## Instance (more power)
 ```c#
-TextInput<string> firstNameInput = new TextInput<string>("First Name:");
+ValueView<string> firstNameInput = new ValueView<string>("First Name:");
 firstNameInput.LabelForegroundColor = ConsoleColor.Cyan;
 
 string firstName = firstNameInput.Read();
@@ -31,7 +31,7 @@ Result:
 
 ## With default value
 ```c#
-TextInput<int> numberInput = new TextInput<int>("Number:");
+ValueView<int> numberInput = new ValueView<int>("Number:");
 numberInput.AcceptDefaultValue = true;
 numberInput.DefaultValue = 42;
 

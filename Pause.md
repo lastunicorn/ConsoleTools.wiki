@@ -2,14 +2,15 @@
 Displays a message to the Console and waits for the user to press any key.
 
 # Features
-- Custom text message
-- Custom key that unlocks the pause. - Or any key if none is provided.
-- Can hide cursor while pausing.
+- **Custom text message**
+- **Custom key that unlocks the pause** - Or any key if none is provided.
+- **Hide cursor while pausing**
+- **Erase after close** - The pause text will be erased after the user presses the unlock key.
 
 # Example
 ## Static method (quick)
 ```c#
-Pause.QuickPause();
+Pause.QuickDisplay();
 ```
 Result:
 
