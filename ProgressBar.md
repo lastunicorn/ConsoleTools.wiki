@@ -34,8 +34,8 @@ Task.Run<Task>(async () =>
 
 finishEvent.Wait();
 
-progressBar.Done();
+progressBar.Close();
 ```
 Result:
 
-[[/images/progress-bar-example-result.png|ProgressBar Example Result]]
+![ProgressBar Example Result](images/progress-bar-example-result.png)

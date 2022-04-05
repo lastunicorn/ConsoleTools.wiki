@@ -36,10 +36,10 @@ using (Spinner spinner = new Spinner(spinnerTemplate))
     spinner.StepMiliseconds = SpinnerStepMilliseconds;
     spinner.Text = "Doing some work";
 
-    spinner.Start();
+    spinner.Display();
 
     // Do some work here.
 
-    spinner.Stop();
+    spinner.Close();
 }
 ```
